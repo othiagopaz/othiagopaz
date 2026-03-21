@@ -12,7 +12,7 @@
 ---
 
 ### Current personal project
-**Ledger** – a personal finance control app inspired by old-school Microsoft Money, but with less gray UI and more TypeScript errors. Just for fun.
+**Ledgr** – a personal finance control app with powerful double-entry bookkeeping. Reliable, strong, eternal.
 
 ---
 
