@@ -1,31 +1,15 @@
-# Hey, I'm Paz
+# Thiago Paz
 
-### Entrepreneur • Professional Problem-Solver (and sometimes Problem-Maker) • Hobbyist developer 
+Forward Deployed Engineer at Brick. I deploy AI agents into insurance underwriting and claims, and I built the internal platform a 20-person company runs on.
 
----
+- Building with LLMs since 2023: agents, evals, MCP servers.
+- TypeScript, Python, SQL.
+- Fluent in `business`, `finance`, and `why-is-this-API-not-working`.
 
-### What I Do
-- Most of the times I'm in business, handling with finance or operations stuff.
-- Write code that's either *clean and elegant* or *a crime against humanity* — depends on the deadline.  
-- Break things on purpose, just to see how they fail (then fix them, eventually).
+## Ledgr
 
----
+**[Ledgr](https://github.com/othiagopaz/ledgr)** is double-entry personal finance on Beancount, with an MCP server so an LLM can record transactions and pull statements. I run my own books on it.
 
-### Current personal project
-**Ledgr** – a personal finance control app with powerful double-entry bookkeeping. Reliable, strong, eternal.
+## Contact
 
----
-
-### Fun Facts
-- I love turning messy workflows into neat software (and coffee into bugs).  
-- Fluent in `business`, `finance`, and `why-is-this-API-not-working`.  
-
----
-
-### Find Me
-If you want to talk code, finance, or why `null` should really be `None`,  
-you’ll probably find me here, buried under commits.
-
----
-
-> *"Go all the way, otherwise don’t even start."* – Bukowski  
+[LinkedIn](https://www.linkedin.com/in/othiagopaz)
